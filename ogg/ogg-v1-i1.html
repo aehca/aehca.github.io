@@ -7,27 +7,14 @@ keywords: ipala, guatemala, covid, health, pandemic
 author: billy, vernon
 ---
 <main role="main">
-    <div class="container-md">
-        <!-- BREADCRUMBS -->
-        <div class="breadcrumbs">
-            <nav>
-                <ol class="breadcrumb">
-                    <li class="breadcrumb-item"><a class="text-info" href="/">Home</a></li>
-                    <li class="breadcrumb-item"><a class="text-info" href="/current.html">Current Events</a></li>
-                </ol>
-            </nav>
-        </div>
-        <!-- END BREADCRUMBS -->
-        <div class="jumbotron">
-            <p></p>
-            <p class="lead text-center">Association for Education and Health in Central America</p>
-            <hr class="my-4">
-            <h4 class="mt-0">Our Guy in Guate - Volume 1 Issue 1</h4>
-            <div class="media justify-content-center">
-                <iframe src="/pdfs/ogg-v1-i1.pdf#toolbar=0" width="100%" height="500px"></iframe>
+    {% include page-header.html title="Our Guy in Guate - Volume 1 Issue 1" parent="Current Events" parent_url="/current.html" %}
+    <div class="container-md page-body">
+        <div class="page-panel">
+            <div class="pdf-frame">
+                <iframe src="/pdfs/ogg-v1-i1.pdf#toolbar=0" title="Our Guy in Guate - Volume 1 Issue 1"></iframe>
             </div>
-            <hr class="my-4">
-            <p class="font-weight-bold">Read another post within the <u>Our Guy in Guate</u> series.</p>
+            <hr>
+            <p class="more-posts">Read another post within the <u>Our Guy in Guate</u> series.</p>
             <div class="list-group">
                 {% for pages in site.pages %}
                 {% if pages.category == 'our-guy-in-guate' %}
@@ -39,8 +26,8 @@ author: billy, vernon
                 {% endif %}
                 {% endfor %}
             </div>
-            <hr class="my-4">
-            <p class="font-weight-bold">Or read another blog post from our authors.</p>
+            <hr>
+            <p class="more-posts">Or read another blog post from our authors.</p>
             <div class="list-group">
                 {% for post in site.posts %}
                 {% if page.title == post.title %}

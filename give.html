@@ -5,34 +5,13 @@ description: "To support our non-profit organization, please donate using the li
 For easy service and to set up recurring payments, use our PayPal link."
 ---
 <main role="main">
-  <div class="container-md">
-    <!-- DONT HAVE THIS ON THE HOME PAGE-->
-    <!-- BREADCRUMBS -->
-    <div class="breadcrumbs">
-      <nav>
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a class="text-info" href="/">Home</a></li>
-          <li class="breadcrumb-item"><a class="text-info" href="#">Give</a></li>
-        </ol>
-      </nav>
-    </div>
-    <!-- END BREADCRUMBS -->
-    <div class="jumbotron">
-      <p></p>
-      <p class="lead text-center">Association for Education and Health in Central America</p>
-      <hr class="my-4">
-      <h4 class="mt-0 font-weight-bolder">Support AEHCA</h4>
-      <p></p>
-      <div class="media">
-        <div class="media-body">
-          AEHCA thanks you for considering a donation to support our mission. Before donating,
-          please review our <a class="text-info" href="/privacy.html">privacy policy</a> and <a class="text-info"
-            href="/terms.html">terms and conditions</a>.
-          <p></p>
-          <p></p>
-          <div class="container">
-            <div class="row">
-              <div class="col text-center">
+  {% include page-header.html title="Support AEHCA" crumb="Give" %}
+  <div class="container-md page-body">
+    <div class="page-panel">
+      <p class="lead">AEHCA thanks you for considering a donation to support our mission. Before donating,
+        please review our <a href="/privacy.html">privacy policy</a> and <a href="/terms.html">terms and conditions</a>.</p>
+      <div class="tiles">
+        <div class="tile tile-yellow tile-center">
                 <!--<img class="rounded" src="/images/zelle_badge-dark-small.jpg"> -->
                 <!-- Modal -->
                 <!--                 <div class="modal fade" id="donateModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
@@ -72,11 +51,6 @@ For easy service and to set up recurring payments, use our PayPal link."
                     </div>
                   </div>
                 </div> -->
-              </div>
-            </div>
-            <div class="row">
-              <div class="col text-center">
-                <br>
                 <!-- PayPal button. got the paypal image from mightywriters-->
                 <form action="https://www.paypal.com/donate" method="post" target="_top">
                   <input type="hidden" name="hosted_button_id" value="HJEL3VHRUCN3G" />
@@ -92,7 +66,6 @@ For easy service and to set up recurring payments, use our PayPal link."
                   style="background: #128aed url(https://donorbox.org/images/white_logo.svg) no-repeat 56px;color: #fff;text-decoration: none;font-family: Verdana,sans-serif;display: inline-block;font-size: 16px;padding: 17px 60px;padding-left: 82px;-webkit-border-radius: 8px;-moz-border-radius: 8px;border-radius: 8px;"
                   href="https://donorbox.org/aehca?default_interval=o">Donate</a>
 
-                <p></p>
                 -->
 
                 <!-- Venmo donation button/link
@@ -111,34 +84,26 @@ For easy service and to set up recurring payments, use our PayPal link."
                   Donate via credit card
                 </button>
                 -->
-              </div>
-            </div>
-            <div class="row">
-              <div class="col text-center">
-                <br>
-                Make checks payable to:
-                <br>
-                <b>AEHCA Inc.</b>
-                <br>
-                Send to:
-                <br>
-                <b>9240 Laurens Way</b> <br>
-                <b>Laurel, MD 20723</b>
-              </div>
-            </div>
-            <hr class="my-4">
-            <div class="row">
-              <h4 class="mt-0 ">Refund Policy</h4>
-              <p>If you have made an error in making your donation or change your mind about contributing
+        </div>
+        <div class="tile tile-center">
+          <p>Make checks payable to:
+            <br>
+            <b>AEHCA Inc.</b>
+            <br>
+            Send to:
+            <br>
+            <b>9240 Laurens Way</b> <br>
+            <b>Laurel, MD 20723</b>
+          </p>
+        </div>
+      </div>
+      <h2>Refund Policy</h2>
+      <p>If you have made an error in making your donation or change your mind about contributing
                 to Association for Education and Health in Central America Inc., we will honor your
                 request for a refund made within 15 business days of your donation. To request a refund,
                 contact us through email at Billy.Earles@eduhealthca.org. Refunds are returned using the
                 original method of payment, except cash donations will be returned via check. If you made
                 your donation by credit card, your refund will be credited to that same credit card.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div> <!-- end of jumbotron-->
+    </div>
   </div>
 </main>

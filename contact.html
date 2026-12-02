@@ -4,46 +4,26 @@ layout: default
 description: Reach out to our CEO and team on this page.
 ---
 <main role="main">
-  <div class="container-md">
-    <!-- DONT HAVE THIS ON THE HOME PAGE-->
-    <!-- BREADCRUMBS -->
-    <div class="breadcrumbs">
-      <nav>
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a class="text-info" href="/">Home</a></li>
-          <li class="breadcrumb-item"><a class="text-info" href="#">Contact</a></li>
-        </ol>
-      </nav>
-    </div>
-    <!-- END BREADCRUMBS -->
-    <div class="jumbotron">
-      <p></p>
-      <p class="lead text-center">Association for Education and Health in Central America</p>
-      <hr class="my-4">
-      <h4 class="mt-0 font-weight-bolder">Contact Information</h4>
-      <p></p>
-      <div class="media">
-        <div class="media-body">
-          <div class="container">
-            <div class="row">
-              <p class="font-weight-bold">Postal Address:</p>
-              <ul style="list-style-type:none;">
-                <li>Association for Education and Health in Central America</li>
-                <li>Bryan Peterson</li>
-                <li>9240 Laurens Way</li>
-                <li>Laurel, MD 20723</li>
-              </ul>
-            </div>
-            <p></p>
-            <div class="row">
-              <p class="font-weight-bold">Email:</p>
-              <ul style="list-style-type:none;">
-                <li>bryan.peterson@eduhealthca.org</li>
-              </ul>
-            </div>
-            <p></p>
-          </div>
+  {% include page-header.html title="Contact Information" crumb="Contact" %}
+  <div class="container-md page-body">
+    <div class="page-panel">
+      <div class="tiles my-0">
+        <div class="tile">
+          <h2>Postal Address:</h2>
+          <ul>
+            <li>Association for Education and Health in Central America</li>
+            <li>Bryan Peterson</li>
+            <li>9240 Laurens Way</li>
+            <li>Laurel, MD 20723</li>
+          </ul>
+        </div>
+        <div class="tile tile-yellow">
+          <h2>Email:</h2>
+          <ul>
+            <li>bryan.peterson@eduhealthca.org</li>
+          </ul>
         </div>
       </div>
     </div>
+  </div>
 </main>

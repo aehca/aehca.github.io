@@ -7,13 +7,10 @@ keywords: guatemala, ipala, education, trip, schools, covid, relief
 author: billy
 ---
 <main role="main">
-    <div class="container-md">
-        <div class="jumbotron">
-            <p></p>
-            <p class="lead text-center">Association for Education and Health in Central America</p>
-            <hr class="my-4">
-            <h4 class="mt-0">{{ page.title }}</h4>
-            <p></p>
+    {% include page-header.html title=page.title parent="Current Events" parent_url="/current.html" %}
+    <div class="container-md page-body">
+        <div class="page-panel">
+            <h2>{{ page.title }}</h2>
             <div class="media">
                 <img src="/images/billy-small.png" class="mr-3 rounded" alt="Billy Earles, CEO of AECHA Inc.">
                 <div class="container">
@@ -22,7 +19,6 @@ author: billy
                             <div class="col-sm-6">
                                 <h6 class="mt-0">Billy Earles, CEO <small class="text-muted">September 18, 2020</small>
                                 </h6>
-                                <p></p>
                             </div>
                             <div class="container">
                                 <div class="row">
@@ -48,7 +44,6 @@ author: billy
                                         </div>
                                     </div>
                                 </div>
-                                <p></p>
                                 <div class="row">
                                     <div class="card">
                                         <div class="row no-gutters">
@@ -69,7 +64,6 @@ author: billy
                                         </div>
                                     </div>
                                 </div>
-                                <p></p>
                                 <div class="row">
                                     <div class="card">
                                         <div class="row no-gutters">
@@ -140,18 +134,17 @@ author: billy
                                         that you can deduct all donations. </p>
                                 </div>
                                 <div class="row">
-                                    <p></p>
-                                    <p>&nbsp;&nbsp;&nbsp;Thanks,<br>
-                                        &nbsp;&nbsp;&nbsp;Billy Earles<br>
-                                        <small class="text-muted">&nbsp;&nbsp;&nbsp;&nbsp;AEHCA<br></small>
-                                        <small class="text-muted">&nbsp;&nbsp;&nbsp;&nbsp;CEO<br></small>
+                                    <p>Thanks,<br>
+                                        Billy Earles<br>
+                                        <small class="text-muted">AEHCA<br></small>
+                                        <small class="text-muted">CEO<br></small>
                                     </p>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <hr class="my-4">
-                    <p class="font-weight-bold">Read another post from our team below.</p>
+                    <hr>
+                    <p class="more-posts">Read another post from our team below.</p>
                     <div class="list-group">
                         {% for post in site.posts %}
                         {% if page.title == post.title %}

@@ -2,32 +2,22 @@
 title: 404
 layout: 404
 ---
-<main role="main">
+<main role="main" class="notice">
   <div class="container-md">
-    <!-- DONT HAVE THIS ON THE HOME PAGE-->
-    <div class="jumbotron">
-      <p></p>
-      <div class="display-4">
-        <img src="/images/main-logo.png" class="img-fluid" alt="AEHCA logo">
+    <div class="page-panel">
+      <img src="/images/main-logo.png" class="notice-logo img-fluid" alt="AEHCA logo">
+      <p class="notice-org">Association for Education and Health in Central America</p>
+      <hr>
+      <h1>404 Error</h1>
+      <div class="byline">
+        <img src="/images/andrew.jpeg" alt="Andrew Peterson, DoIT of AEHCA">
+        <p class="mb-0"><strong>Andrew Peterson, Director of Information and Technology</strong> <small
+            class="text-muted">{{ site.time | date: '%B %d, %Y' }}</small></p>
       </div>
-      <p class="lead text-center">Association for Education and Health in Central America</p>
-      <hr class="my-4">
-      <h4 class="mt-0 text-danger">404 Error</h4>
-      <p></p>
-      <div class="media">
-        <img src="/images/andrew.jpeg" class="mr-3 rounded" alt="Andrew Peterson, DoIT of AEHCA">
-        <div class="media-body">
-          <h6 class="mt-0">Andrew Peterson, Director of Information and Technology <small
-              class="text-muted">{{ site.time | date: '%B %d, %Y' }}</small></h6>
-          OOPS! Looks like you tried to access something that isn't here any more. Please click
-          the button below to return to a page we know about.
-        </div>
-      </div>
-      <p></p>
-      <div class="row">
-        <div class="col text-center">
-          <a class="btn btn-info" href="/" role="button">Return Home</a>
-        </div>
+      <p>OOPS! Looks like you tried to access something that isn't here any more. Please click
+        the button below to return to a page we know about.</p>
+      <div class="text-center mt-4">
+        <a class="btn btn-ink btn-lg" href="/" role="button">Return Home</a>
       </div>
     </div>
   </div>
