@@ -3,101 +3,56 @@ title: About
 layout: default
 ---
 <main role="main">
-  <div class="container-md">
-    <!-- DONT HAVE THIS ON THE HOME PAGE-->
-    <!-- BREADCRUMBS -->
-    <div class="breadcrumbs">
-      <nav>
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a class="text-info" href="/">Home</a></li>
-          <li class="breadcrumb-item"><a class="text-info" href="#">About</a></li>
-        </ol>
-      </nav>
-    </div>
-    <!-- END BREADCRUMBS -->
-    <div class="jumbotron">
-      <p></p>
-      <p class="lead text-center">Association for Education and Health in Central America</p>
-      <hr class="my-4">
-      <h4 class="mt-0 font-weight-bolder">About Us</h4>
-      <p></p>
-      <div class="media">
-        <div class="media-body">
-          We are an Association of hope, working together with the people of Central America as
-          partners to build a lasting relationship through education while building healthy
-          living conditions. We have great hope that a different future is possible.
-          We hope that by working together that all participants will be transformed personally
-          and help to make the world a better place.
-          <p></p>
-          <p>We have a board of directors responsible for legal organizational governance,
-            ensuring that we operate ethically and with fiscal responsibility.</p>
-          <p></p>
-          <div class="container">
-            <div class="row">
-              <div class="card">
-                <div class="row no-gutters">
-                  <div class="col-sm-7">
-                    <div class="card-body">
-                      <h5 class="card-title">Vision</h5>
-                      <p class="card-text">Our vision is to plant the seed of knowledge through education,
-                        nurture that seed so that it grows and spreads, and develops into healthy and
-                        prosperous communities throughout Central America.</p>
-                    </div>
-                  </div>
-                  <div class="col-sm-5">
-                    <img src="/images/vision.jpg" class="card-img-top h-100" alt="AEHCA logo">
-                  </div>
-                </div>
-              </div>
-            </div>
-            <p></p>
-            <div class="row">
-              <div class="card">
-                <div class="row no-gutters">
-                  <div class="col-sm-5">
-                    <img src="/images/history.jpg" class="card-img-top h-100" alt="AEHCA history">
-                  </div>
-                  <div class="col-sm-7">
-                    <div class="card-body">
-                      <h5 class="card-title">History</h5>
-                      <p class="card-text">Our CEO traveled with the Cedar Ridge Community Church to Ipala Guatemala in
-                        2018 for the first time. He was stunned to see the living conditions that the people there were
-                        living in. His heart ached for what he saw and he talked with the leadership of CRCC about it on
-                        his return trip in 2019. From these two visits AEHCA was formed.<br><br>
-
-                        In March 2020, AEHCA was approved as a 501(c)(3) Non-Profit Organization. In our first year, we
-                        worked closely with CRCC as a partner in their activities. We had our first fundraiser December
-                        2, 2020 on Giving Tuesday. And then there came a pandemic.<br><br>
-
-                        In 2021, AEHCA established an advanced scholarship program. Initially providing 5 students a
-                        Scholarship to attend college. We provided Food three times to those suffering because of the
-                        Covid-19 pandemic, and we purchased desks for one school so that their students didn’t have to
-                        sit on the floor.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <p></p>
-            <row class="row">
-              <div class="card">
-                <div class="row no-gutters">
-                  <div class="col-sm-7">
-                    <div class="card-body">
-                      <h5 class="card-title">Our Logo</h5>
-                      <p class="card-text">Is a symbol of healthy activity for equal but diverse people
-                        working together in partnership while focusing on a foundation of education.</p>
-                    </div>
-                  </div>
-                  <div class="col-sm-5">
-                    <img src="/images/about-logo.png" class="card-img-top h-100" alt="AEHCA logo">
-                  </div>
-                </div>
-            </row>
-            </row>
-          </div>
+  {% include page-header.html title="About Us" crumb="About" %}
+  <div class="container-md page-body">
+    <div class="page-panel">
+      <p class="lead">We are an Association of hope, working together with the people of Central America as
+        partners to build a lasting relationship through education while building healthy
+        living conditions. We have great hope that a different future is possible.
+        We hope that by working together that all participants will be transformed personally
+        and help to make the world a better place.</p>
+      <p>We have a board of directors responsible for legal organizational governance,
+        ensuring that we operate ethically and with fiscal responsibility.</p>
+      <section class="feature">
+        <div class="feature-text">
+          <h2>Vision</h2>
+          <p>Our vision is to plant the seed of knowledge through education,
+            nurture that seed so that it grows and spreads, and develops into healthy and
+            prosperous communities throughout Central America.</p>
         </div>
-      </div>
+        <div class="feature-media">
+          <img src="/images/vision.jpg" alt="AEHCA logo">
+        </div>
+      </section>
+      <section class="feature feature-stack feature-yellow">
+        <div class="feature-media">
+          <img src="/images/history.jpg" alt="AEHCA history">
+        </div>
+        <div class="feature-text">
+          <h2>History</h2>
+          <p>Our CEO traveled with the Cedar Ridge Community Church to Ipala Guatemala in
+            2018 for the first time. He was stunned to see the living conditions that the people there were
+            living in. His heart ached for what he saw and he talked with the leadership of CRCC about it on
+            his return trip in 2019. From these two visits AEHCA was formed.</p>
+          <p>In March 2020, AEHCA was approved as a 501(c)(3) Non-Profit Organization. In our first year, we
+            worked closely with CRCC as a partner in their activities. We had our first fundraiser December
+            2, 2020 on Giving Tuesday. And then there came a pandemic.</p>
+          <p>In 2021, AEHCA established an advanced scholarship program. Initially providing 5 students a
+            Scholarship to attend college. We provided Food three times to those suffering because of the
+            Covid-19 pandemic, and we purchased desks for one school so that their students didn’t have to
+            sit on the floor.</p>
+        </div>
+      </section>
+      <section class="feature feature-orange">
+        <div class="feature-text">
+          <h2>Our Logo</h2>
+          <p>Is a symbol of healthy activity for equal but diverse people
+            working together in partnership while focusing on a foundation of education.</p>
+        </div>
+        <div class="feature-media feature-media-logo">
+          <img src="/images/about-logo.png" alt="AEHCA logo">
+        </div>
+      </section>
     </div>
   </div>
 </main>

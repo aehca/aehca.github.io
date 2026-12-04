@@ -1,0 +1,25 @@
+{% comment %}
+Colored band at the top of every inside page.
+title: page heading
+crumb: text for the current page in the breadcrumbs (leave out on stories)
+parent, parent_url: optional page between Home and this one
+{% endcomment %}
+<div class="page-header">
+    <div class="container-md">
+        <!-- BREADCRUMBS -->
+        <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/">Home</a></li>
+                {% if include.parent %}
+                <li class="breadcrumb-item"><a href="{{ include.parent_url }}">{{ include.parent }}</a></li>
+                {% endif %}
+                {% if include.crumb %}
+                <li class="breadcrumb-item"><a href="#" aria-current="page">{{ include.crumb }}</a></li>
+                {% endif %}
+            </ol>
+        </nav>
+        <!-- END BREADCRUMBS -->
+        <p class="page-header-org">Association for Education and Health in Central America</p>
+        <h1>{{ include.title }}</h1>
+    </div>
+</div>

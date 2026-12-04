@@ -6,28 +6,15 @@ keywords: guatemala, olapa, education, families, health, relief, expansion, new,
 author: Vernon
 ---
 <main role="main">
-    <div class="container-md">
-        <!-- BREADCRUMBS -->
-        <div class="breadcrumbs">
-            <nav>
-                <ol class="breadcrumb">
-                    <li class="breadcrumb-item"><a class="text-info" href="/">Home</a></li>
-                    <li class="breadcrumb-item"><a class="text-info" href="/current.html">Current Events</a></li>
-                </ol>
-            </nav>
-        </div>
-        <!-- END BREADCRUMBS -->
-        <div class="jumbotron">
-            <p></p>
-            <p class="lead text-center">Association for Education and Health in Central America</p>
-            <hr class="my-4">
-            <p></p>
+    {% include page-header.html title=page.title parent="Current Events" parent_url="/current.html" %}
+    <div class="container-md page-body">
+        <div class="page-panel">
             <div class="media">
                 <div class="container">
                     <div class="media-body">
                         <div class="row">
                             <div class="container">
-                                <h4 class="mt-0">{{ page.title }}</h4>
+                                <h2>{{ page.title }}</h2>
                                 <p>It’s in our name and our DNA that AEHCA Inc. will expand within Guatemala and into
                                     other countries. This year we laid the foundation to start working in the community
                                     of Olopa which is about an hour and half distant. A group of local leaders formed a
@@ -46,8 +33,8 @@ author: Vernon
                                         and healthier living will make for happier Olopenses. Thank you!</i>”</p>
                             </div>
                         </div>
-                        <hr class="my-4">
-                        <p class="font-weight-bold">Read another post from our team below.</p>
+                        <hr>
+                        <p class="more-posts">Read another post from our team below.</p>
                         <div class="list-group">
                             {% for post in site.posts %}
                             {% if page.title == post.title %}
